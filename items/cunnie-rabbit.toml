@@ -1,0 +1,21 @@
+title = "Cunnie Rabbit, Mr. Spider and the Other Beef"
+description = "Folk tales told in Sierra Leone, many of them Temne, written down by two Americans and published in 1903. The storytellers' own words are lively, but the authors' remarks about them show the views of that time."
+kind = "book"
+language = "en"
+creator = ["Florence M. Cronise", "Henry W. Ward"]
+date = "1903"
+license = "Public domain"
+commercial = true
+copy = true
+source = "https://www.gutenberg.org/ebooks/48828"
+tags = ["Sierra Leone", "Stories", "Folk tales"]
+
+[identifiers]
+gutenberg = "48828"
+
+# Project Gutenberg makes its files again now and then, so the size and sha256 can stop matching.
+[file]
+name = "pg48828-images.epub"
+url = "https://www.gutenberg.org/ebooks/48828.epub.images"
+size = 0
+sha256 = ""

@@ -1,0 +1,32 @@
+# Downloads items' files, and compares their size and SHA-256 with what the items say: the changed items in a pull request,
+# and every item once a month. Its log shows the right size and SHA-256 for a new one. It isn't one of the checks
+# that a pull request needs, since a website can be down.
+name: Files
+
+on:
+  pull_request:
+    paths: ["items/**"]
+  schedule:
+    - cron: "17 4 3 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  files:
+    name: Files match
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 2
+      - name: Download and compare them
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          names=()
+          if [[ $EVENT == pull_request ]]; then
+            mapfile -t names < <(git diff --name-only --diff-filter=d HEAD^1 HEAD -- items | sed 's|^items/||; s|\.toml$||')
+          fi
+          python3 tools/build_index.py --files "${names[@]}"

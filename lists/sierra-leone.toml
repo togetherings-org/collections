@@ -1,0 +1,16 @@
+title = "Sierra Leone"
+description = "The country's history, stories, and places."
+icon = "sierra-leone.svg"
+
+[[section]]
+title = "Start here"
+items = ["wikipedia-sierra-leone", "wikipedia-freetown"]
+
+[[section]]
+title = "Culture and stories"
+items = ["cunnie-rabbit"]
+
+[[section]]
+title = "Civil war and peace"
+note = "The war lasted from 1991 to 2002. Afterwards, the Truth and Reconciliation Commission listened to thousands of people, and wrote down what had happened and how to stop it from happening again."
+items = ["trc-report-children"]

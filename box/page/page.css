@@ -1,0 +1,55 @@
+/* Collections. The colors are Front Desk's (github.com/togetherings-org/front-desk), so the box looks like one place: text
+   is at least 4.5:1 against what's behind it, and the edges of things to press 3:1, in both themes. */
+:root, [data-theme="light"] {
+  --page: #ffffff; --soft: #f1f3f4; --text: #000000; --text2: #4d5156; --edge: #767b82; --line: #dadce0;
+  --accent: #1a4fa3; --warn: #fff4d6; --warn-edge: #9a6700; --point: #ffffff; --point-edge: #000000; color-scheme: light;
+}
+[data-theme="dark"] {
+  --page: #0e1620; --soft: #1e2b38; --text: #ffffff; --text2: #c4ccd5; --edge: #7d8b99; --line: #2c3a48;
+  --accent: #8ab4f8; --warn: #33290f; --warn-edge: #e0b13c; --point: #000000; --point-edge: #ffffff; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--page); color: var(--text); font: 17px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+a { color: var(--accent); }
+a:hover, a:focus-visible, input:hover, input:focus-visible {
+  outline: none; box-shadow: 0 0 0 3px var(--point), 0 0 0 6px var(--point-edge); position: relative; z-index: 1; border-radius: 6px;
+}
+main:focus { outline: none; }
+.skip { position: absolute; left: 8px; top: -60px; background: var(--page); padding: 8px 12px; z-index: 2; }
+.skip:focus { top: 8px; }
+nav, main { max-width: 800px; margin: 0 auto; padding: 0 20px; }
+/* Front Desk's menu, where a box has it, floats at the top: the links start below it. */
+nav { padding-top: 52px; }
+nav a + a::before { content: "\203a"; display: inline-block; margin: 0 8px 0 4px; color: var(--text2); }
+main { padding-bottom: 40px; }
+h1 { font-size: 30px; line-height: 1.2; margin: 12px 0 4px; }
+h2 { font-size: 21px; margin: 34px 0 6px; }
+p { margin: 4px 0; max-width: 68ch; }
+.icon { width: 64px; height: 64px; border-radius: 14px; flex: none; background: var(--soft); }
+.about { display: flex; gap: 18px; align-items: center; margin-top: 10px; }
+.about h1 { margin-top: 0; }
+.notice { margin: 18px 0 0; padding: 12px 16px; background: var(--warn); border-left: 5px solid var(--warn-edge); border-radius: 4px; max-width: none; }
+.note, .credit, .count, .by { color: var(--text2); }
+.find { margin-top: 22px; }
+.find label { display: block; font-weight: 600; margin-bottom: 4px; }
+.find input { width: 100%; font: inherit; color: inherit; padding: 10px 14px; border: 1px solid var(--edge); border-radius: 8px; background: var(--soft); }
+ul { list-style: none; margin: 8px 0 0; padding: 0; }
+section li { padding: 14px 0; border-top: 1px solid var(--line); }
+section li a { display: inline-flex; flex-direction: column; align-items: flex-start; }
+.title { font-weight: 600; font-size: 18px; line-height: 1.35; text-decoration: underline; text-underline-offset: 3px; }
+section li a { text-decoration: none; }
+.kind { color: var(--text2); font-size: 14px; }
+.credit, .by { font-size: 14px; }
+.by { margin-top: 34px; }
+.all li { margin-top: 14px; }
+.all a { display: flex; gap: 16px; align-items: center; padding: 14px; border: 1px solid var(--edge); border-radius: 12px; text-decoration: none; }
+.all a > span { display: flex; flex-direction: column; }
+.all .what { color: var(--text); }
+.all .count { font-size: 14px; }
+@media (max-width: 480px) {
+  h1 { font-size: 25px; }
+  .about { gap: 14px; }
+  .about .icon { width: 52px; height: 52px; }
+}
+@media print { nav, .find, .skip { display: none; } }

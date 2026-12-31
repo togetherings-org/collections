@@ -1,0 +1,16 @@
+title = "Freetown"
+description = "The capital city: how it began, and what it's like now."
+kind = "article"
+language = "en"
+creator = "Wikipedia contributors"
+license = "CC BY-SA 4.0"
+license_url = "https://creativecommons.org/licenses/by-sa/4.0/"
+commercial = true
+copy = true
+source = "https://en.wikipedia.org/wiki/Freetown"
+tags = ["Sierra Leone", "Cities"]
+
+# A page of another item
+[page]
+of = "wikipedia-for-schools"
+path = "Freetown"

@@ -1,0 +1,16 @@
+title = "Cholera"
+description = "How cholera spreads, its signs, and why losing water is the danger."
+kind = "article"
+language = "en"
+creator = "Wikipedia contributors"
+license = "CC BY-SA 4.0"
+license_url = "https://creativecommons.org/licenses/by-sa/4.0/"
+commercial = true
+copy = true
+source = "https://en.wikipedia.org/wiki/Cholera"
+tags = ["Illnesses", "Water"]
+
+# A page of another item
+[page]
+of = "wikipedia-for-schools"
+path = "Cholera"

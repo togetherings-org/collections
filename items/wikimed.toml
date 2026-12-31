@@ -1,0 +1,19 @@
+title = "WikiMed medical encyclopedia"
+description = "Wikipedia's articles about illnesses, medicines, and the body. Written by volunteers, so check anything important with a health worker."
+kind = "website"
+language = "en"
+creator = "Wikipedia contributors"
+date = "2026-10"
+license = "CC BY-SA 4.0"
+license_url = "https://creativecommons.org/licenses/by-sa/4.0/"
+commercial = true
+copy = true
+source = "https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Medicine"
+
+[zim]
+name = "wikipedia_en_medicine_maxi"
+
+[file]
+url = "https://download.kiwix.org/zim/wikipedia/wikipedia_en_medicine_maxi_2026-10.zim"
+size = 1864210320
+sha256 = "9a1570f2f346aa18694ee520e0483f19b7447f69e0970e2f727c53ccf0dcc7d6"

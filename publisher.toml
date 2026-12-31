@@ -1,0 +1,4 @@
+# Who publishes these collections. "id" starts every item's permanent ID, so never change it.
+id = "togetherings"
+name = "Togetherings"
+website = "https://togetherings.org"

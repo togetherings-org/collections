@@ -1,0 +1,18 @@
+title = "Truth and Reconciliation Commission report for the children of Sierra Leone"
+description = "The civil war as children lived through it, and what the Commission asked for afterwards. It describes violence, so read it with an adult or a teacher."
+kind = "book"
+language = "en"
+creator = "Sierra Leone Truth and Reconciliation Commission"
+publisher = "Truth and Reconciliation Commission"
+date = "2004"
+license = "CC BY-NC-ND 3.0"
+license_url = "https://creativecommons.org/licenses/by-nc-nd/3.0/"
+commercial = false
+copy = true
+source = "https://www.sierraleonetrc.org/"
+tags = ["Sierra Leone", "History", "Civil war"]
+
+[file]
+url = "https://www.sierraleonetrc.org/downloads/childrensreport.pdf"
+size = 0
+sha256 = ""

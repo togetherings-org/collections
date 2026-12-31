@@ -1,0 +1,17 @@
+title = "Sierra Leone standard treatment guidelines, 2021"
+description = "How to recognize and treat the most common conditions in Sierra Leone, with doses. For prescribers, pharmacists, and other health workers."
+kind = "book"
+language = "en"
+creator = "Sierra Leone Ministry of Health and Sanitation"
+publisher = "Ministry of Health and Sanitation"
+date = "2021"
+license = "Free to copy with credit, but not to sell"
+commercial = false
+copy = true
+source = "https://mohs.gov.sl/"
+tags = ["Health workers", "Medicines", "Sierra Leone"]
+
+[file]
+url = "https://mohs.gov.sl/download/71/pharmaceutical-service/18081/standard-treatment-guidelines_sierra-leone-2021-edition.pdf"
+size = 0
+sha256 = ""
