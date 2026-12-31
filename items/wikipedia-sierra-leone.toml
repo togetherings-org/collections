@@ -1,0 +1,16 @@
+title = "Sierra Leone"
+description = "The country's land, people, history, and government. A good place to start."
+kind = "article"
+language = "en"
+creator = "Wikipedia contributors"
+license = "CC BY-SA 4.0"
+license_url = "https://creativecommons.org/licenses/by-sa/4.0/"
+commercial = true
+copy = true
+source = "https://en.wikipedia.org/wiki/Sierra_Leone"
+tags = ["Sierra Leone", "Geography", "Government"]
+
+# A page of another item
+[page]
+of = "wikipedia-for-schools"
+path = "Sierra_Leone"

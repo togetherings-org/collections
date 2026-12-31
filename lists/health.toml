@@ -1,0 +1,8 @@
+title = "Health"
+description = "Illnesses, medicines, and staying well."
+icon = "health.svg"
+notice = "This can help you learn, but it can't tell you what's wrong with someone. If someone is very ill, get them to a health worker as soon as you can."
+
+[[section]]
+title = "For everyone"
+items = ["wikipedia-malaria", "wikipedia-cholera", "nhs-medicines", "wikimed"]

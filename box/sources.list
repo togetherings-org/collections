@@ -1,0 +1,3 @@
+# Where this box's collections come from: the address of each publisher's index.json, one on a line. A list can only
+# name files for Kiwix, Calibre-Web, and Kolibri, but add only publishers that you trust to choose them.
+https://raw.githubusercontent.com/togetherings-org/collections/main/index.json

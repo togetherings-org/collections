@@ -1,0 +1,13 @@
+__pycache__/
+dist/
+# Items' files never go in the repository: only their addresses do (docs/format.md)
+*.zim
+*.epub
+*.pdf
+*.mp3
+*.mp4
+*.m4a
+*.ogg
+*.opus
+*.webm
+*.zip
