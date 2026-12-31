@@ -17,5 +17,5 @@ gutenberg = "48828"
 [file]
 name = "pg48828-images.epub"
 url = "https://www.gutenberg.org/ebooks/48828.epub.images"
-size = 0
-sha256 = ""
+size = 2263792
+sha256 = "a4833d38d29f072c0d482b9ba5738eef10360c86914af65a1b436667b95c2afb"

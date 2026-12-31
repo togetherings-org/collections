@@ -26,6 +26,7 @@ for name, one in index["collections"].items():
     shown.append((one, sum(len(items) for _, items in sections)))
     with open("%s/%s.html" % (www, name), "w", encoding="utf-8") as f:
         f.write(pages.collection(one, sections))
+health = dict((one["name"], count) for one, count in shown)["health"]
 with open(www + "/index.html", "w", encoding="utf-8") as f:
     f.write(pages.all_collections(shown))
 with socket.socket() as s:
@@ -77,7 +78,7 @@ try:
         box.fill("zzz")
         assert "Nothing" in page.locator("#found").inner_text()
         box.fill("")
-        assert page.locator("section li:visible").count() == 5
+        assert page.locator("section li:visible").count() == health
         assert page.get_by_text("can't tell you what's wrong").is_visible()
         print("- finding things in a collection")
 
@@ -90,7 +91,7 @@ try:
 
         page = browser.new_context(java_script_enabled=False).new_page()
         page.goto(web + "/collections/health")
-        assert page.locator("section li:visible").count() == 5 and not page.locator("#find").is_visible()
+        assert page.locator("section li:visible").count() == health and not page.locator("#find").is_visible()
         assert page.goto(web + "/collections/no-such").status == 404
         print("- without scripts, and a collection that isn't there")
         browser.close()

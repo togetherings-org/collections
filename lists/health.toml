@@ -6,8 +6,3 @@ notice = "This can help you learn, but it can't tell you what's wrong with someo
 [[section]]
 title = "For everyone"
 items = ["wikipedia-malaria", "wikipedia-cholera", "nhs-medicines", "wikimed"]
-
-[[section]]
-title = "For health workers"
-note = "Written for people with medical training. The doses are only safe for someone who knows how to use them."
-items = ["standard-treatment-guidelines-2021"]

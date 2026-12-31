@@ -77,7 +77,7 @@ def collection(one, sections):
     if one.get("notice"):
         body.append('<p class="notice">%s</p>' % escape(one["notice"]))
     # Only with a few items or more, and only with scripts on (page.js shows it).
-    if count > 4:
+    if count > 3:
         body.append('<div class="find" hidden><label for="find">Find in this collection</label>'
                     '<input type="search" id="find" autocomplete="off"><p id="found" role="status"></p></div>')
     for section, items in sections:
