@@ -1,0 +1,15 @@
+title = "Singe Maps: Sierra Leone"
+description = "A map game: find the country's 18 districts, its coast, rivers, and lakes, and its land and mountains."
+kind = "game"
+language = "mul"
+creator = "Togetherings"
+license = "CC BY"
+commercial = true
+copy = true
+source = "https://faya.games/singe/"
+tags = ["Sierra Leone", "Geography", "Maps"]
+
+# In the Faya Games test channel for now. The release channel will have the same content ID.
+[kolibri]
+channel = "3a44537d3118579790193c06119e6d98"
+content = "dbbb76a3772d53ebafaa6be38dfe54de"
